@@ -1,0 +1,17 @@
+{
+  "name": "market-fret",
+  "version": "1.0.0",
+  "description": "Place de marché de fret : chargeurs, transporteurs et commissionnaires",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
